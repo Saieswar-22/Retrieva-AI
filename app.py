@@ -1,4 +1,5 @@
-
+# Retrieva AI
+# Intelligent Hybrid Retrieval and Semantic Document Reasoning
 import os
 import re
 import streamlit as st
@@ -8,7 +9,7 @@ from src.config import RAG_CONFIG
 from src.rag_engine import RAGEngine
 
 st.set_page_config(
-    page_title="PDF RAG Chatbot",
+    page_title="Retrieva AI",
     page_icon="📚",
     layout="wide",
 )
@@ -73,11 +74,13 @@ def main():
     if "document_names" not in st.session_state:
         st.session_state.document_names = []
 
-    st.title("📚 PDF Question & Answer Chatbot")
+    st.title("Retrieva AI")
+    st.subheader("Intelligent Hybrid Retrieval and Semantic Document Reasoning")
+
     st.caption(
-        "Ask questions about your uploaded PDFs. "
-        "Answers are grounded in retrieved document passages."
-    )
+    "Transform your PDF documents into searchable knowledge. "
+    "Ask questions and receive context-aware answers powered by AI."
+)
 
     with st.sidebar:
         st.header("Documents")
@@ -187,7 +190,7 @@ def main():
 
         st.markdown(
             """
-            **Retrieval pipeline retained from your notebook**
+            **Powered by an Intelligent Hybrid Retrieval Pipeline**
 
             - `all-MiniLM-L6-v2` embeddings
             - FAISS semantic retrieval + BM25 keyword retrieval

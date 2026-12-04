@@ -1,3 +1,14 @@
+HEAD
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+artifacts/*
+!artifacts/.gitkeep
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -224,3 +235,4 @@ artifacts/
 *.pdf
 .streamlit/secrets.toml
 PROJECT_CONTENTS.txt
+origin/main

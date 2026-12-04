@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific files
+artifacts/
+*.pdf
+.streamlit/secrets.toml
+PROJECT_CONTENTS.txt

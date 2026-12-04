@@ -1,6 +1,5 @@
-# PDF RAG Chatbot
-
-A Streamlit PDF question-answering application based on the implementation in `RAG_backup.ipynb`.
+Retrieva AI
+Intelligent Hybrid Retrieval and Semantic Document Reasoning
 
 ## RAG pipeline retained from the notebook
 
